@@ -1,0 +1,180 @@
+
+/* =========================================
+   IDENTITY MARQUEE
+========================================= */
+
+html,
+body {
+    overflow-x: clip;
+}
+
+
+.identity-marquee {
+    /* --marquee-bg: #080b11; */
+    --marquee-blue: #182b45;
+    /* --marquee-blue-border: #29466b; */
+    --marquee-text: #e8edf5;
+    /* --marquee-accent: #75a9e8; */
+
+    position: relative;
+    width: 100%;
+    padding: 48px 0;
+    overflow: hidden;
+    background: var(--marquee-bg);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    isolation: isolate;
+}
+
+/* Individual scrolling strips */
+
+.identity-marquee .marquee-track {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+
+    will-change: transform;
+}
+
+.identity-marquee .marquee-track-left {
+    transform: rotate(-2deg);
+    animation: marquee-left 32s linear infinite;
+}
+
+.identity-marquee .marquee-track-right {
+    transform: rotate(2deg);
+    animation: marquee-right 32s linear infinite;
+}
+
+/* Content groups */
+
+.identity-marquee .marquee-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 40px;
+
+    padding: 18px 30px;
+
+    background: var(--marquee-blue);
+    border-top: 1px solid var(--marquee-blue-border);
+    border-bottom: 1px solid var(--marquee-blue-border);
+
+    white-space: nowrap;
+}
+/* Typography */
+
+.identity-marquee .marquee-content span {
+    font-family: inherit;
+    font-size: clamp(25px, 4vw, 48px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+
+    color: var(--marquee-text);
+    text-transform: uppercase;
+}
+
+/* Separators */
+
+.identity-marquee .marquee-content .marquee-dot {
+    font-size: 23px;
+    color: var(--marquee-accent);
+    font-weight: 400;
+}
+
+/* Animations */
+
+@keyframes marquee-left {
+    from {
+        transform: translateX(0) rotate(-2deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(-2deg);
+    }
+}
+
+@keyframes marquee-right {
+    from {
+        transform: translateX(-50%) rotate(2deg);
+    }
+
+    to {
+        transform: translateX(0) rotate(2deg);
+    }
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .identity-marquee {
+        padding: 35px 0;
+        gap: 12px;
+    }
+
+    .identity-marquee .marquee-content {
+        gap: 22px;
+        padding: 13px 18px;
+    }
+
+    .identity-marquee .marquee-content span {
+        font-size: clamp(22px, 6vw, 32px);
+        letter-spacing: -0.8px;
+    }
+
+    .identity-marquee .marquee-content .marquee-dot {
+        font-size: 17px;
+    }
+
+    .identity-marquee .marquee-track-left {
+        transform: rotate(-2deg);
+    }
+
+    .identity-marquee .marquee-track-right {
+        transform: rotate(2deg);
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .identity-marquee .marquee-track {
+        animation: none !important;
+        transform: none !important;
+    }
+
+    .identity-marquee {
+        overflow: hidden;
+    }
+}
+
+
+.identity-marquee {
+
+    /* Break out of parent container */
+    width: 100vw;
+    max-width: none;
+
+    position: relative;
+    left: 50%;
+    margin-left: -50vw;
+
+    box-sizing: border-box;
+    overflow: hidden;
+
+    padding: 65px 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    background: var(--marquee-bg);
+    isolation: isolate;
+}
