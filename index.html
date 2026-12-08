@@ -1,12 +1,10 @@
-<!-- Website Design and Develop by : Pranjal Vidyarthi
-About Pranjal Vidyarthi - Pranjal Vidyarthi is a Tech Content Creator in YouTube known for his Creativity skills with help the help modern tools he create stunning and beauitful UI Design. He has a knowlege of serveral modern tools and coding languages except web designing and development he is intersect in the field of Cyberseurity, Robotics and many more. -->
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
 
 <!-- Website Information -->
 <title>The Creative Coder | Pranjal</title>
-
 <meta name="description"
 content="Explore The Creative Coder — projects, web development, cybersecurity and AI.">
 
@@ -17,7 +15,7 @@ content="Explore The Creative Coder — projects, web development, cybersecurity
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Creative Coder">
 <meta property="og:description"
-content="Explore projects, web development, cybersecurity and AI About Pranjal Vidyarthi - Pranjal Vidyarthi is a Tech Content Creator in YouTube known for his Creativity skills with help the help modern tools he create stunning and beauitful UI Design. He has a knowlege of serveral modern tools and coding languages except web designing and development he is intersect in the field of Cyberseurity, Robotics and many more.">
+content="Explore projects, web development, cybersecurity and AI.">
 <meta property="og:url" content="https://pranjalvidyarthi.github.io/">
 <meta property="og:image"
 content="https://pranjalvidyarthi.github.io/public/images/preview.png">
@@ -53,6 +51,9 @@ content="https://pranjalvidyarthi.github.io/public/images/preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+<!-- Font awesome - icons  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
 
 
 <!-- Google Fonts -->
@@ -74,9 +75,11 @@ href="https://cdn.jsdelivr.net/npm/splitting@1.0.6/dist/splitting.css">
 <!-- Custom CSS -->
 
 <link rel="stylesheet" href="styles/button-slide-animation.css">
+<link rel="stylesheet" href="styles/social-icons.css">
 <link rel="stylesheet" href="styles/main.css">
 <link rel="stylesheet" href="styles/marquie.css">
 <link rel="stylesheet" href="styles/cursor.css">
+<link rel="stylesheet" href="styles/image-carousel.css">
 <link rel="stylesheet" href="styles/video-player.css">
 <link rel="stylesheet" href="styles/loader.css">
 <link rel="stylesheet" href="styles/scroll-reveal.css">
@@ -717,6 +720,50 @@ Web development projects using HTML, CSS, JavaScript, React.js
   </div>
 </section>
 
+<hr style="color: wheat; border: 1.2px solid;">
+<br>
+<!-- Certifcate and License -->
+<section>
+<div class="certificate-heading">
+  <p>Certificates</p>
+</div> 
+<br>
+
+<div class="slider-container">
+
+    <div class="slider-content">
+
+        <div class="slider-single">
+            <img class="slider-single-image" src="assets/certificate/ai-fluency-claude-academy.PNG" alt="1" />
+            <h1 class="slider-single-title">AI Fluency : Framework and Foundation <br> <a href="https://academy.claude.com/verify/985b91e49922516adecfee384cd8520e" target="_blank">Verification Link </a></h1>
+            <a class="slider-single-likes" href="javascript:void(0);">
+<i class="fa-brands fa-claude"></i>
+                <p>Claude Academy</p>
+            </a>
+        </div>
+
+        <div class="slider-single">
+            <img class="slider-single-image" src="assets/certificate/generative-ai-prompt-LinkedIn-learning.jpg" alt="2" />
+            <h1 class="slider-single-title">Generative AI : Prompts to Partnership <br><a href="https://www.linkedin.com/learning/certificates/c9220791353cca6526406f080cd963001148e97a045702fe87b351e1e4e924e7/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BbM8%2F1rc6TGeS93FFBrqmkg%3D%3D" target="_blank">Verification Link</a></h1>
+            <a class="slider-single-likes" href="javascript:void(0);">
+  <i class="fa-brands fa-linkedin" style="color: rgba(28, 148, 196, 0.726);"></i>
+                <p>LikedIn- Learning</p>
+            </a>
+        </div>
+
+        <div class="slider-single">
+            <img class="slider-single-image" src="assets/certificate/introduction-cybersecurity-simplilearn.jpg" alt="3" />
+            <h1 class="slider-single-title">Introduction to CyberSecurity <br><a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fsimpli-web.app.link%2Fe%2FyGNCSaWup8b&urlhash=6ryK&mt=uxVofj8cQuXwqGbNABHzpCoQDx5V-khlaoQx8xGwSzWxFFCrd_eZdJt8EgV_Tm5ahIcIV2PK3fNPQHcuC8qfuUuoi3mldgjV1yqJKJ6tVw7D7K7f-h5Xb5IaQi38I5MVnkwPhAjhnycCuBdJg7i2mLo1HsR067yz3Tu0ufPmLmxKXHtFsT5q3OzEMmXp&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BbM8%2F1rc6TGeS93FFBrqmkg%3D%3D">Verification Link</a></h1>
+            <a class="slider-single-likes" href="javascript:void(0);">
+<i class="fa-solid fa-graduation-cap"></i>
+                <p>SkilliUp</p>
+            </a>
+        </div>
+
+
+    </div>
+</div>
+</section>
 
    <!-- Footer -->
     <footer>
@@ -726,6 +773,9 @@ Web development projects using HTML, CSS, JavaScript, React.js
     </footer>
 
 
+  </div><!-- /.wrap -->
+
+ 
 
 
   <!-- Pull cord: drag down and release to switch theme -->
@@ -734,9 +784,10 @@ Web development projects using HTML, CSS, JavaScript, React.js
     aria-label="Pull cord to switch light and dark theme"></div>
 
   <!-- Scripts -->
-     +<script src="scripts/type-role.js"></script>
+  <script src="scripts/type-role.js"></script>
    <script src="scripts/loader.js"></script>
    <script src="scripts/skill-pop-up.js"></script>
+   <script src="scripts/image-carousel.js"></script>
    <script src="scripts/marquie.js"></script>
    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.4/TweenMax.min.js"></script>
    <script src="scripts/video-player.js"></script>
