@@ -179,7 +179,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       live: "https://pranjalvidyarthi.github.io/GestureFX/hand-frame.html",
 
-      source: "https://github.com/pranjalvidyarthi/GestureFXt",
+      source: "https://github.com/pranjalvidyarthi/GestureFX",
     },
   };
 
