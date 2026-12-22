@@ -74,6 +74,8 @@
   <link rel="stylesheet" href="styles/cursor.css">
   <!-- Try Hack Me  -->
   <link rel="stylesheet" href="styles/tryhackme.css">
+  <!-- Blog section  -->
+  <link rel="stylesheet" href="styles/blog.css">
   <link rel="stylesheet" href="styles/image-carousel.css">
   <link rel="stylesheet" href="styles/video-player.css">
   <link rel="stylesheet" href="styles/loader.css">
@@ -666,6 +668,49 @@
     <br>
     <hr style="color: wheat; border: 1.2px solid;">
 
+<!-- BLOG SECTION: place this after the Projects section and before Contact -->
+<section class="blog-section" id="blog" aria-labelledby="blog-title">
+  <div class="blog-heading">
+    <div>
+      <span class="blog-kicker">WRITING / PUBLICATIONS</span>
+      <h2 id="blog-title">Notes from my <span>digital journey.</span></h2>
+      <p class="blog-intro">Tutorials, experiments and practical things I learn while exploring technology.</p>
+    </div>
+    <a class="blog-all-link" href="https://dev.to/thecreativecoder" target="_blank" rel="noopener noreferrer">
+      View DEV profile <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <div class="blog-featured" id="blog-featured">
+    <a class="blog-featured-visual" href="https://dev.to/thecreativecoder/how-to-install-kali-linux-alongside-windows-1011-dual-boot-a-complete-beginners-guide-2i8b"
+       target="_blank" rel="noopener noreferrer" aria-label="Read the Kali Linux dual boot guide on DEV Community">
+      <div class="blog-terminal" aria-hidden="true">
+        <div class="blog-terminal-top"><i></i><i></i><i></i><span>terminal — kali-linux</span></div>
+        <div class="blog-terminal-content">
+          <p><b>pranjal@kali</b>:~$ ls</p>
+          <p>boot&nbsp;&nbsp; home&nbsp;&nbsp; windows&nbsp;&nbsp; tools</p>
+          <p><b>pranjal@kali</b>:~$ <span class="blog-cursor">_</span></p>
+        </div>
+      </div>
+    </a>
+    <div class="blog-featured-copy">
+      <span class="blog-source">FEATURED ARTICLE · DEV COMMUNITY</span>
+      <h3>How to Install Kali Linux Alongside Windows 10/11 (Dual Boot): A Complete Beginner's Guide</h3>
+      <p>A beginner-friendly walkthrough to setting up Kali Linux alongside an existing Windows installation.</p>
+      <div class="blog-meta"><span>LINUX</span><span>DUAL BOOT</span><span>BEGINNER GUIDE</span></div>
+      <a class="blog-read-link" href="https://dev.to/thecreativecoder/how-to-install-kali-linux-alongside-windows-1011-dual-boot-a-complete-beginners-guide-2i8b"
+         target="_blank" rel="noopener noreferrer">Read article <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <div class="blog-latest-heading">
+    <h3>More writing</h3>
+    <span>FROM MY DEV COMMUNITY PROFILE</span>
+  </div>
+  <div class="blog-grid" id="dev-articles" aria-live="polite">
+    <p class="blog-loading">Fetching latest articles…</p>
+  </div>
+</section>
 
     <section class="contact-banner" id="contact">
       <div class="contact-container">
@@ -736,6 +781,9 @@
       </div>
     </section>
 
+
+    
+    
     <hr style="color: wheat; border: 1.2px solid;">
     <br>
     <!-- Certifcate and License -->
@@ -889,7 +937,8 @@
   <script src="scripts/theme-pull-card.js"></script>
    <!-- Manual data update remove this in next development  -->
   <script src="scripts/tryhackme-manual-update-data.js"></script> 
-
+  <!-- Blog script -->
+   <script src="scripts/blog.js"></script>
   <script src="scripts/local-time.js"></script>
 
 
